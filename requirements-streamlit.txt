@@ -1,0 +1,18 @@
+# Streamlit-specific requirements
+streamlit>=1.31.0
+watchdog>=3.0.0
+
+# Core dependencies (if not already installed)
+anthropic>=0.21.0
+chromadb>=0.4.0
+pypdf>=4.0.0
+sentence-transformers>=2.3.0
+python-dotenv>=1.0.0
+
+# Voice (optional)
+speechrecognition>=3.10.0
+pyttsx3>=2.90
+PyAudio>=0.2.13
+
+# Utilities
+requests>=2.31.0
